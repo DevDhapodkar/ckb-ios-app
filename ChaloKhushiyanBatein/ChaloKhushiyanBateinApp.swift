@@ -43,3 +43,4 @@ struct ChaloKhushiyanBateinApp: App {
 // Commit 34: Add loading state stub to HomeView
 // Commit 35: Create UI constants file
 // Commit 36: Refactor ContactView map button
+// Commit 37: Add copyright text to AboutUsView
