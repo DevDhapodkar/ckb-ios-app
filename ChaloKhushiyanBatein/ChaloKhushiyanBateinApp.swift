@@ -12,3 +12,4 @@ struct ChaloKhushiyanBateinApp: App {
 // Commit 3: Add primary and secondary colors to assets
 // Commit 4: Update HomeView mission cards padding
 // Commit 5: Add semantic colors for UI elements
+// Commit 6: Fix alignment in AboutUsView
