@@ -27,3 +27,4 @@ struct ChaloKhushiyanBateinApp: App {
 // Commit 18: Fix multiline text alignment in HomeView
 // Commit 19: Refactor InitiativeRow to use modern SwiftUI list style
 // Commit 20: Add custom fonts setup file
+// Commit 21: Update shadow opacity on cards
