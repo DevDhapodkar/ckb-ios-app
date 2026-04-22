@@ -22,3 +22,4 @@ struct ChaloKhushiyanBateinApp: App {
 // Commit 13: Add accessibility labels to MissionCard icons
 // Commit 14: Refactor JoinUsView sections
 // Commit 15: Add validation logic skeleton for volunteer forms
+// Commit 16: Update ContactView map link formatting
