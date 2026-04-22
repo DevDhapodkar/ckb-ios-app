@@ -34,3 +34,4 @@ struct ChaloKhushiyanBateinApp: App {
 // Commit 25: Create APIClient stub
 // Commit 26: Update app name in entry point
 // Commit 27: Fix ContactView spacing issues
+// Commit 28: Add custom button style for JoinUsView
