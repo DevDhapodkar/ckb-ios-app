@@ -14,3 +14,4 @@ struct ChaloKhushiyanBateinApp: App {
 // Commit 5: Add semantic colors for UI elements
 // Commit 6: Fix alignment in AboutUsView
 // Commit 7: Refactor MissionCard into separate component file
+// Commit 8: Add background color to ContentView tab bar
