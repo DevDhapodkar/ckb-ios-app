@@ -20,3 +20,4 @@ struct ChaloKhushiyanBateinApp: App {
 // Commit 11: Add utility extension for hex color conversion
 // Commit 12: Improve DonationRow tap area
 // Commit 13: Add accessibility labels to MissionCard icons
+// Commit 14: Refactor JoinUsView sections
