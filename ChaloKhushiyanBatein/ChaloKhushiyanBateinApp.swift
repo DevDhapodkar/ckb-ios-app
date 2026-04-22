@@ -38,3 +38,4 @@ struct ChaloKhushiyanBateinApp: App {
 // Commit 29: Create Model folder for future data structures
 // Commit 30: Add User struct stub
 // Commit 31: Add Donation struct stub
+// Commit 32: Refactor HomeView to use Foreach for initiatives
