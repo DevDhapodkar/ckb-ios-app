@@ -16,3 +16,4 @@ struct ChaloKhushiyanBateinApp: App {
 // Commit 7: Refactor MissionCard into separate component file
 // Commit 8: Add background color to ContentView tab bar
 // Commit 9: Update typography in HomeView
+// Commit 10: Add logo placeholder in HomeView header
