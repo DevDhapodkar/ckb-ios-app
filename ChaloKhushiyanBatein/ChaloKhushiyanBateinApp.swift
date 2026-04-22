@@ -31,3 +31,4 @@ struct ChaloKhushiyanBateinApp: App {
 // Commit 22: Add animation to HomeView cards
 // Commit 23: Refactor DonationView links
 // Commit 24: Add placeholder for future networking layer
+// Commit 25: Create APIClient stub
