@@ -40,3 +40,4 @@ struct ChaloKhushiyanBateinApp: App {
 // Commit 31: Add Donation struct stub
 // Commit 32: Refactor HomeView to use Foreach for initiatives
 // Commit 33: Update tab icons to fill variants
+// Commit 34: Add loading state stub to HomeView
