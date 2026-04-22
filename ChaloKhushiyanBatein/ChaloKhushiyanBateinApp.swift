@@ -21,3 +21,4 @@ struct ChaloKhushiyanBateinApp: App {
 // Commit 12: Improve DonationRow tap area
 // Commit 13: Add accessibility labels to MissionCard icons
 // Commit 14: Refactor JoinUsView sections
+// Commit 15: Add validation logic skeleton for volunteer forms
