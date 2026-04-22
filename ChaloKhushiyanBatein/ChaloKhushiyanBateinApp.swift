@@ -28,3 +28,4 @@ struct ChaloKhushiyanBateinApp: App {
 // Commit 19: Refactor InitiativeRow to use modern SwiftUI list style
 // Commit 20: Add custom fonts setup file
 // Commit 21: Update shadow opacity on cards
+// Commit 22: Add animation to HomeView cards
