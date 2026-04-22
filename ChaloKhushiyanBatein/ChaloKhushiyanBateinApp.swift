@@ -8,3 +8,4 @@ struct ChaloKhushiyanBateinApp: App {
         }
     }
 }
+// Commit 2: Refactor ContentView to use custom color scheme
