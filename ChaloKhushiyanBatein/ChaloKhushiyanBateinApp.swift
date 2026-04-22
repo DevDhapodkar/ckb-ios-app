@@ -33,3 +33,4 @@ struct ChaloKhushiyanBateinApp: App {
 // Commit 24: Add placeholder for future networking layer
 // Commit 25: Create APIClient stub
 // Commit 26: Update app name in entry point
+// Commit 27: Fix ContactView spacing issues
