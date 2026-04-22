@@ -37,3 +37,4 @@ struct ChaloKhushiyanBateinApp: App {
 // Commit 28: Add custom button style for JoinUsView
 // Commit 29: Create Model folder for future data structures
 // Commit 30: Add User struct stub
+// Commit 31: Add Donation struct stub
