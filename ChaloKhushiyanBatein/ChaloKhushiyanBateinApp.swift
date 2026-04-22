@@ -30,3 +30,4 @@ struct ChaloKhushiyanBateinApp: App {
 // Commit 21: Update shadow opacity on cards
 // Commit 22: Add animation to HomeView cards
 // Commit 23: Refactor DonationView links
+// Commit 24: Add placeholder for future networking layer
