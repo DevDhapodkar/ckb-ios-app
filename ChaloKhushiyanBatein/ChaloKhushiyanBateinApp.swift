@@ -23,3 +23,4 @@ struct ChaloKhushiyanBateinApp: App {
 // Commit 14: Refactor JoinUsView sections
 // Commit 15: Add validation logic skeleton for volunteer forms
 // Commit 16: Update ContactView map link formatting
+// Commit 17: Add scroll view to AboutUsView for smaller screens
