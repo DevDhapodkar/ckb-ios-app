@@ -36,3 +36,4 @@ struct ChaloKhushiyanBateinApp: App {
 // Commit 27: Fix ContactView spacing issues
 // Commit 28: Add custom button style for JoinUsView
 // Commit 29: Create Model folder for future data structures
+// Commit 30: Add User struct stub
