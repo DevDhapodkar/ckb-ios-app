@@ -19,3 +19,4 @@ struct ChaloKhushiyanBateinApp: App {
 // Commit 10: Add logo placeholder in HomeView header
 // Commit 11: Add utility extension for hex color conversion
 // Commit 12: Improve DonationRow tap area
+// Commit 13: Add accessibility labels to MissionCard icons
