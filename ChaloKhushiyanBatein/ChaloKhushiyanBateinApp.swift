@@ -25,3 +25,4 @@ struct ChaloKhushiyanBateinApp: App {
 // Commit 16: Update ContactView map link formatting
 // Commit 17: Add scroll view to AboutUsView for smaller screens
 // Commit 18: Fix multiline text alignment in HomeView
+// Commit 19: Refactor InitiativeRow to use modern SwiftUI list style
