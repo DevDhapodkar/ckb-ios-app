@@ -29,3 +29,4 @@ struct ChaloKhushiyanBateinApp: App {
 // Commit 20: Add custom fonts setup file
 // Commit 21: Update shadow opacity on cards
 // Commit 22: Add animation to HomeView cards
+// Commit 23: Refactor DonationView links
