@@ -46,3 +46,4 @@ struct ChaloKhushiyanBateinApp: App {
 // Commit 37: Add copyright text to AboutUsView
 // Commit 38: Create Localizable.strings skeleton
 // Commit 39: Update HomeView navigation title display mode
+// Commit 40: Finalize initial UI polish
