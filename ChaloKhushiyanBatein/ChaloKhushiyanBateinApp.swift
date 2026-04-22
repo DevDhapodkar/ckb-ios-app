@@ -11,3 +11,4 @@ struct ChaloKhushiyanBateinApp: App {
 // Commit 2: Refactor ContentView to use custom color scheme
 // Commit 3: Add primary and secondary colors to assets
 // Commit 4: Update HomeView mission cards padding
+// Commit 5: Add semantic colors for UI elements
