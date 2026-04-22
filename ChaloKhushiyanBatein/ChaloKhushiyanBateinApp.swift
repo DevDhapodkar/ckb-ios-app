@@ -24,3 +24,4 @@ struct ChaloKhushiyanBateinApp: App {
 // Commit 15: Add validation logic skeleton for volunteer forms
 // Commit 16: Update ContactView map link formatting
 // Commit 17: Add scroll view to AboutUsView for smaller screens
+// Commit 18: Fix multiline text alignment in HomeView
