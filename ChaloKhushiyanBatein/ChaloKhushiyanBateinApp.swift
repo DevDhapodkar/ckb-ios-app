@@ -13,3 +13,4 @@ struct ChaloKhushiyanBateinApp: App {
 // Commit 4: Update HomeView mission cards padding
 // Commit 5: Add semantic colors for UI elements
 // Commit 6: Fix alignment in AboutUsView
+// Commit 7: Refactor MissionCard into separate component file
